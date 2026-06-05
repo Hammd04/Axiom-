@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Axiom — Strategy & Growth</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+        <link rel="stylesheet" href="file.css">
+</head>
+
+<body>
+
+   
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+        <div class="nav__inner">
+            <a href="#" class="nav__logo">Axio<span>m</span></a>
+
+            <ul class="nav__links" role="list">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="nav__cta">Get Started</a></li>
+            </ul>
+
+            <!-- Hamburger toggle (JS-free: uses checkbox trick) -->
+            <button class="nav__hamburger" aria-label="Open menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    
+    <div class="nav__mobile" id="mobileMenu" role="dialog" aria-label="Mobile menu">
+        <a href="#services" onclick="closeMenu()">Services</a>
+        <a href="#process" onclick="closeMenu()">Process</a>
+        <a href="#about" onclick="closeMenu()">About</a>
+        <a href="#contact" onclick="closeMenu()">Contact</a>
+    </div>
+
+
+    <section class="hero" id="home" aria-label="Hero section">
+        <div class="hero__body container">
+            <div class="hero__eyebrow">
+                <span class="divider"></span>
+                <span class="label">Strategy &amp; Growth Consulting</span>
+            </div>
+
+            <h1 class="hero__heading">
+                We build<br>
+                <em>businesses</em><br>
+                that last.
+            </h1>
+
+            <p class="hero__sub">
+                Axiom partners with founders and executives to unlock
+                sustainable growth — through rigorous strategy, sharp
+                execution, and data-grounded decisions.
+            </p>
+
+            <div class="hero__actions">
+                <a href="#contact" class="btn-primary">Book a Discovery Call</a>
+                <a href="#services" class="btn-ghost">Our services</a>
+            </div>
+        </div>
+
+        <div class="hero__stats container" role="list" aria-label="Key statistics">
+            <div class="hero__stat" role="listitem">
+                <div class="hero__stat-num">240<sup>+</sup></div>
+                <div class="hero__stat-label">Clients served</div>
+            </div>
+            <div class="hero__stat" role="listitem">
+                <div class="hero__stat-num">$4.2<sup>B</sup></div>
+                <div class="hero__stat-label">Revenue generated</div>
+            </div>
+            <div class="hero__stat" role="listitem">
+                <div class="hero__stat-num">17<sup>yr</sup></div>
+                <div class="hero__stat-label">In the industry</div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════
+       MARQUEE
+  ═══════════════════════════════ -->
+    <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+            <!-- Doubled for seamless loop -->
+            <span class="marquee-item">Market Entry</span>
+            <span class="marquee-item">Growth Strategy</span>
+            <span class="marquee-item">Operational Excellence</span>
+            <span class="marquee-item">Brand Architecture</span>
+            <span class="marquee-item">M&amp;A Advisory</span>
+            <span class="marquee-item">Digital Transformation</span>
+            <span class="marquee-item">Talent &amp; Culture</span>
+            <span class="marquee-item">Market Entry</span>
+            <span class="marquee-item">Growth Strategy</span>
+            <span class="marquee-item">Operational Excellence</span>
+            <span class="marquee-item">Brand Architecture</span>
+            <span class="marquee-item">M&amp;A Advisory</span>
+            <span class="marquee-item">Digital Transformation</span>
+            <span class="marquee-item">Talent &amp; Culture</span>
+        </div>
+    </div>
+
+
+    <!-- ═══════════════════════════════
+       SERVICES
+  ═══════════════════════════════ -->
+    <section class="services" id="services" aria-label="Services">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <div class="hero__eyebrow" style="margin-bottom:1rem">
+                        <span class="divider"></span>
+                        <span class="label">What we do</span>
+                    </div>
+                    <h2 class="section-heading">
+                        Sharp thinking.<br>
+                        <em>Real results.</em>
+                    </h2>
+                </div>
+                <p class="section-desc">
+                    Each engagement is built around your specific constraints,
+                    opportunities, and ambitions — no off-the-shelf frameworks.
+                </p>
+            </div>
+
+            <div class="services__grid" role="list">
+                <article class="service-card" role="listitem">
+                    <div class="service-num">01</div>
+                    <div class="service-icon" aria-hidden="true">◈</div>
+                    <h3 class="service-title">Growth Strategy</h3>
+                    <p class="service-body">
+                        We map your market landscape, identify high-leverage entry
+                        points, and build a roadmap that turns ambition into
+                        compounding returns.
+                    </p>
+                </article>
+
+                <article class="service-card" role="listitem">
+                    <div class="service-num">02</div>
+                    <div class="service-icon" aria-hidden="true">⬡</div>
+                    <h3 class="service-title">Operational Design</h3>
+                    <p class="service-body">
+                        Eliminating drag inside your organisation — streamlining
+                        workflows, realigning teams, and building systems that scale
+                        without breaking.
+                    </p>
+                </article>
+
+                <article class="service-card" role="listitem">
+                    <div class="service-num">03</div>
+                    <div class="service-icon" aria-hidden="true">◎</div>
+                    <h3 class="service-title">M&amp;A Advisory</h3>
+                    <p class="service-body">
+                        From target identification to post-merger integration, we
+                        guide deals that genuinely create value rather than just
+                        adding complexity.
+                    </p>
+                </article>
+
+                <article class="service-card" role="listitem">
+                    <div class="service-num">04</div>
+                    <div class="service-icon" aria-hidden="true">△</div>
+                    <h3 class="service-title">Brand Architecture</h3>
+                    <p class="service-body">
+                        Positioning, messaging hierarchy, and portfolio logic —
+                        built to resonate with customers and remain coherent as
+                        you grow.
+                    </p>
+                </article>
+
+                <article class="service-card" role="listitem">
+                    <div class="service-num">05</div>
+                    <div class="service-icon" aria-hidden="true">⊕</div>
+                    <h3 class="service-title">Digital Transformation</h3>
+                    <p class="service-body">
+                        Technology alone changes nothing. We redesign the underlying
+                        processes and culture so that new tools actually deliver on
+                        their promise.
+                    </p>
+                </article>
+
+                <article class="service-card" role="listitem">
+                    <div class="service-num">06</div>
+                    <div class="service-icon" aria-hidden="true">◇</div>
+                    <h3 class="service-title">Executive Coaching</h3>
+                    <p class="service-body">
+                        Rigorous, private, and honest — working directly with
+                        founders and C-suite leaders on the decisions that define
+                        their companies.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════
+       PROCESS
+  ═══════════════════════════════ -->
+    <section class="process" id="process" aria-label="Our process">
+        <div class="container">
+            <div class="process__grid">
+                <div class="process__sticky">
+                    <div class="hero__eyebrow" style="margin-bottom:1rem">
+                        <span class="divider"></span>
+                        <span class="label">How we work</span>
+                    </div>
+                    <h2 class="section-heading">
+                        A process<br>built around<br><em>clarity.</em>
+                    </h2>
+                    <p
+                        style="margin-top:1.5rem;font-size:.875rem;color:var(--text-muted);line-height:1.8;max-width:280px">
+                        Four phases. No ambiguity. Every step is designed to produce
+                        a concrete, usable output — not a deck you'll shelve.
+                    </p>
+                </div>
+
+                <div class="process__steps">
+                    <div class="step">
+                        <div class="step-num">01</div>
+                        <div>
+                            <h3 class="step-title">Discovery &amp; Diagnosis</h3>
+                            <p class="step-body">
+                                We spend the first two weeks going deep — interviews,
+                                data, market analysis. The goal is an honest picture of
+                                where you actually are, not where you think you are.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-num">02</div>
+                        <div>
+                            <h3 class="step-title">Strategic Blueprint</h3>
+                            <p class="step-body">
+                                Based on diagnosis, we synthesise options and recommend a
+                                clear direction. You receive a written strategy document —
+                                not a slide deck — with explicit reasoning you can stress-test.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-num">03</div>
+                        <div>
+                            <h3 class="step-title">Execution Support</h3>
+                            <p class="step-body">
+                                Strategy is only useful if it gets implemented. We embed
+                                alongside your team for the critical early months,
+                                unblocking obstacles and adjusting as reality unfolds.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-num">04</div>
+                        <div>
+                            <h3 class="step-title">Review &amp; Handoff</h3>
+                            <p class="step-body">
+                                A structured retrospective at the close of every engagement.
+                                What worked, what didn't, and how your team can carry
+                                the momentum forward independently.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════
+       CTA BAND
+  ═══════════════════════════════ -->
+    <section class="cta-band" id="contact" aria-label="Call to action">
+        <div class="cta-band__inner container">
+            <div class="hero__eyebrow" style="justify-content:center;margin-bottom:.5rem">
+                <span class="divider"></span>
+                <span class="label">Let's talk</span>
+            </div>
+            <h2 class="cta-band__heading">
+                Ready to build<br><em>something serious?</em>
+            </h2>
+            <a href="mailto:hello@axiom.co" class="btn-primary">hello@axiom.co</a>
+        </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════
+       FOOTER
+  ═══════════════════════════════ -->
+    <footer class="footer" id="about" role="contentinfo">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="#" class="nav__logo">Axio<span>m</span></a>
+                    <p>
+                        A strategy consultancy built for founders and executives
+                        who want honest thinking, not comfortable answers.
+                        Based in New York — working globally.
+                    </p>
+                </div>
+
+                <div class="footer__col">
+                    <p class="footer__col-title">Services</p>
+                    <ul role="list">
+                        <li><a href="#services">Growth Strategy</a></li>
+                        <li><a href="#services">Operational Design</a></li>
+                        <li><a href="#services">M&amp;A Advisory</a></li>
+                        <li><a href="#services">Brand Architecture</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <p class="footer__col-title">Company</p>
+                    <ul role="list">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Team</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Insights</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <p class="footer__col-title">Contact</p>
+                    <ul role="list">
+                        <li><a href="mailto:hello@axiom.co">hello@axiom.co</a></li>
+                        <li><a href="tel:+12125550180">+1 (212) 555 0180</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">Twitter / X</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copy">© 2026 Axiom Strategy Group LLC. All rights reserved.</p>
+                <div class="footer__socials" aria-label="Social media links">
+                    <a href="#" aria-label="LinkedIn">in</a>
+                    <a href="#" aria-label="Twitter">X</a>
+                    <a href="#" aria-label="Email">✉</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        }
+        function closeMenu() {
+            document.getElementById('mobileMenu').classList.remove('open');
+        }
+        // Close mobile menu on resize
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) closeMenu();
+        });
+    </script>
+</body>
+
+</html>
